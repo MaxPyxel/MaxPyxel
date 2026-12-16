@@ -48,4 +48,7 @@
   <a href="https://maxpyxel.github.io/Ajedres/" target="_blank">
     <img src="https://imagepaste.org/i/b37meh8t.png" height="60px">
   </a>
+  <a href="https://maxpyxel.github.io/Taller-de-Robotica-Aurora/" target="_blank">
+    <img src="https://imagepaste.org/i/q9j3nudn.png" height="60px">
+  </a>
 </div>
